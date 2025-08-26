@@ -1,0 +1,32 @@
+#include<stdio.h>
+#include<conio.h>
+#include<stdio.h>
+#include<math.h>
+intfloat(intm)
+{
+int i,f=1;
+for(i=1;i<m;i++)
+{
+f=f*i;
+}
+return f;
+}
+void main()
+{
+intx,n,i;
+float,rad,res,sum=0;
+clrscr();
+printf("Enter degree /n");
+scanf("%d",&n);
+printf("Enter the number of terms/n");
+scanf("%d",&n);
+rad=x*3.14/180;
+for(i=1;i<=n;i+=2)
+{
+if((i-1)%4==0)
+sum=sum+pow(rad,i)/fout(i);
+}
+else
+sum=sum(rad,i)/float(i);
+printf("Calculate sin(%d)=%f",x,sum);
+printf("/n Library sin(%d)=%f,xsin(rad));
